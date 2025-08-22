@@ -1,0 +1,14 @@
+name: PSObjectTools
+id: ari:cloud:compass:eddcc978-84fc-448e-904c-0d4d7a6ccae6:component/dcebf165-b94d-4d6f-a806-e63f9a99f66a/1221d6ae-5732-471d-83be-94c5aaaf540d
+description: Functions to enable advanced PSObject analysis and comparison.
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+  - synced-with-jsm
+customFields: null
